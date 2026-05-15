@@ -1,0 +1,9 @@
+margarita_city_cpanel_ed25519
+margarita_city_cpanel_ed25519.pub
+acl.txt
+node.log
+node.pid
+*.bak-*
+passenger.htaccess.disabled
+node_modules/
+.env

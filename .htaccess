@@ -1,0 +1,5 @@
+PassengerAppRoot /home/jamweb/public_html/margarita-city
+PassengerBaseURI /margarita-city
+PassengerNodejs /opt/alt/alt-nodejs20/root/usr/bin/node
+PassengerAppType node
+PassengerStartupFile server.js
